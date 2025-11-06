@@ -45,8 +45,7 @@ function onKeyClick(event) {
         // stanEl.classList.remove('red');
         // stanEl.classList.remove('green');
         // vidpovidEl.textContent = "";
-    }
-    if (event.key !== keys[currentIndex]) {
+    } else {
         stanEl.classList.remove('green');
         stanEl.classList.add('red');
         stanEl.textContent = `Ви програли! :(, спробуйте знову!`;
